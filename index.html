@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d25">
+<title>For Mahi ✨ | A Little Birthday Surprise</title>
+<style>
+:root{--bg:#100b1d;--panel:#21152e;--pink:#ff83b5;--gold:#ffd98a;--text:#fff5fb;--muted:#d7c4d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 10%,#49234d 0,transparent 32%),radial-gradient(circle at 90% 30%,#38204d 0,transparent 28%),var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:35px 35px;z-index:-1}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;padding:12px;background:#100b1ddd;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff18}
+nav a{color:#f9d9ed;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}
+section{padding:78px 20px;max-width:960px;margin:auto}.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding-top:70px}
+.kicker{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif}
+h1{font-size:clamp(48px,10vw,92px);line-height:1.02;margin:18px 0;color:#ffe5f2;text-shadow:0 0 28px #ff83b566}
+h2{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 18px;color:#ffd7e9}
+p{color:var(--muted);font-size:18px}.lead{max-width:650px;margin:18px auto 30px}
+.btn{border:1px solid #ffacd0;background:linear-gradient(135deg,#ff83b5,#b85c9c);color:#230f27;border-radius:30px;padding:13px 23px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;font: bold 14px Arial,sans-serif;box-shadow:0 8px 30px #ff83b533}
+.btn.secondary{background:transparent;color:#ffe3f1;border-color:#ffffff55;box-shadow:none}
+.glass{background:linear-gradient(145deg,#ffffff12,#ffffff06);border:1px solid #ffffff20;border-radius:24px;padding:26px;box-shadow:0 18px 50px #0003}
+.center{text-align:center}.divider{color:var(--pink);font-size:24px;text-align:center;letter-spacing:10px;margin:18px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:28px}
+.photos img{width:100%;height:360px;object-fit:cover;border-radius:20px;border:1px solid #ffffff35;box-shadow:0 15px 35px #0005}
+.caption{font:12px Arial,sans-serif;letter-spacing:1px;color:#f7bcd7;text-align:center;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:25px}
+.flip{min-height:150px;border:1px solid #ffffff25;border-radius:18px;background:#ffffff0c;color:var(--text);padding:20px;cursor:pointer;font-size:16px}
+.flip strong{display:block;color:var(--gold);font:12px Arial,sans-serif;letter-spacing:1px;margin-bottom:12px}
+.note{border-left:3px solid var(--pink);padding:10px 0 10px 20px;margin:20px 0;color:#f4dce9;font-size:19px}
+.gamegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:480px;margin:24px auto}
+.tile{aspect-ratio:1;border:1px solid #ffb9d7;border-radius:14px;background:#39213f;color:#fff;font-size:clamp(22px,5vw,34px);cursor:pointer}
+.tile.open,.tile.done{background:#ffe0ed;color:#34152e}.tile.done{opacity:.65}
+input{padding:13px 15px;border-radius:12px;border:1px solid #ffffff45;background:#170f25;color:white;width:min(100%,330px);font-size:16px}
+.result{min-height:32px;color:var(--gold);margin-top:12px}
+.timeline{border-left:1px solid #ff9ec7;margin:25px 0 0 10px;padding-left:25px}
+.timeline div{margin:0 0 25px;position:relative}.timeline div:before{content:"✦";position:absolute;left:-34px;color:var(--gold)}
+footer{text-align:center;padding:70px 20px 90px;background:linear-gradient(transparent,#30193466)}
+.small{font:12px Arial,sans-serif;color:#bda8c1;letter-spacing:.5px}
+@media(max-width:520px){section{padding:60px 17px}.photos img{height:310px}.gamegrid{gap:7px}}
+</style>
+</head>
+<body>
+<nav><a href="#hello">Start</a><a href="#gallery">Little gallery</a><a href="#game">Mini game</a><a href="#letter">A note</a></nav>
+
+<section class="hero" id="hello">
+ <div>
+  <div class="kicker">A tiny corner of the internet, made for one person</div>
+  <h1>Hey, Mahi <span style="color:#ff9fc9">♡</span></h1>
+  <p class="lead">Some birthdays deserve more than a quick “HBD”. So here’s a little page, a little game, a few smiles, and a wish sent across the distance.</p>
+  <a class="btn" href="#gallery">Open your surprise ✨</a>
+  <div class="divider">✧ ♡ ✧</div>
+  <div class="small">MADE WITH GOOD WISHES · 16 DECEMBER</div>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="center"><div class="kicker">Chapter 01 · The photo corner</div><h2>A few frames, a little sparkle</h2>
+ <p>Two snapshots, one birthday page, and enough butterflies to decorate the whole screen. 🦋</p></div>
+ <div class="photos">
+  <div><img src="assets/mahi-photo-1.jpg" alt="Mahi's photo one"><div class="caption">THE BUTTERFLY EFFECT 🦋</div></div>
+  <div><img src="assets/mahi-photo-2.jpg" alt="Mahi's photo two"><div class="caption">SUNSHINE, BUT MAKE IT A SELFIE 🌼</div></div>
+ </div>
+</section>
+
+<section>
+ <div class="center"><div class="kicker">Chapter 02 · Tiny truths</div><h2>Tap a card. No cheating 😌</h2><p>Three little birthday reminders. Choose any card to reveal it.</p></div>
+ <div class="cards">
+  <button class="flip" onclick="reveal(this,'You deserve days that feel gentle, people who are kind, and reasons to laugh until your cheeks hurt.')"><strong>01 · OPEN ME</strong>One important reminder</button>
+  <button class="flip" onclick="reveal(this,'Your smile has a suspicious talent for making ordinary moments feel less ordinary. That is your superpower.')"><strong>02 · OPEN ME</strong>A totally scientific fact</button>
+  <button class="flip" onclick="reveal(this,'May this new year bring you courage for your plans, peace for your heart, and surprises better than this website.')"><strong>03 · OPEN ME</strong>Your birthday wish</button>
+ </div>
+</section>
+
+<section id="game">
+ <div class="center"><div class="kicker">Chapter 03 · The memory match</div><h2>Unlock the little stars ⭐</h2><p>Find all four matching pairs. You get unlimited tries; birthday privileges!</p></div>
+ <div class="glass center">
+  <div class="small">MATCHING PAIRS: <span id="score">0</span>/4</div>
+  <div class="gamegrid" id="gamegrid"></div>
+  <div class="result" id="gameResult">Ready? Tap any two cards.</div>
+  <button id="secretBtn" class="btn" style="display:none;margin:14px auto 0" onclick="document.getElementById('secret').style.display='block';document.getElementById('secret').scrollIntoView({behavior:'smooth'});">Unlock your secret letter ♡</button>
+  <button class="btn secondary" onclick="startGame()">Shuffle & play again</button>
+ </div>
+</section>
+
+<section>
+ <div class="center"><div class="kicker">Chapter 04 · A tiny timeline</div><h2>Across the miles</h2><p>Distance can change the way people share moments, but a kind wish can still travel.</p></div>
+ <div class="timeline">
+  <div><strong style="color:#ffd98a">Different places</strong><p>Different skies, different routines, and a whole lot of kilometres in between.</p></div>
+  <div><strong style="color:#ffd98a">Little moments</strong><p>Chats, random jokes, silly updates, and the small things that can make a day brighter.</p></div>
+  <div><strong style="color:#ffd98a">Today · Your day</strong><p>A fresh chapter for you. I hope it is full of good people, good news, and unexpected happiness.</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="glass center">
+  <div class="kicker">Chapter 05 · Birthday quiz</div><h2>One last question…</h2>
+  <p>What should Mahi's birthday year contain the most?</p>
+  <input id="answer" placeholder="Type your answer here…" maxlength="60">
+  <br><br><button class="btn" onclick="birthdayAnswer()">Lock in my answer</button>
+  <div class="result" id="answerResult"></div>
+ </div>
+</section>
+
+
+<section id="secret" style="display:none">
+ <div class="center"><div class="kicker">BONUS UNLOCKED · JUST FOR YOU</div><h2>One little secret… ♡</h2>
+ <p>You found the hidden page. Okay, birthday detective, this one's for you.</p></div>
+ <div class="glass">
+  <p><strong style="color:#ffd98a">Dear Mahi,</strong></p>
+  <p>Plot twist: this website was not made by a professional designer. It was made by someone who wanted your birthday to feel a little more special than an ordinary notification. 😌</p>
+  <p>And yes, I added a whole game just to make you work for one tiny letter. Consider it my harmless birthday-level mischief. 😂</p>
+  <p>Jokes aside, I hope you know that you deserve kindness, respect, and happiness—not just today, but on the random Tuesdays too. Whatever life looks like from here, I genuinely hope it treats you gently.</p>
+  <p>Thank you for the good memories we got to share. I won't turn this birthday wish into an expectation or ask you for anything in return. Just take this as a small smile delivered across the distance.</p>
+  <p>Now go enjoy your cake, take your pictures, and don't forget to act a little extra today. Birthday rules. 🎂</p>
+  <p style="text-align:right;color:#ffd98a;font-size:20px">— Krishna ♡</p>
+ </div>
+</section>
+
+<section id="letter">
+ <div class="center"><div class="kicker">Final chapter · A note for you</div><h2>Dear Mahi,</h2></div>
+ <div class="glass">
+  <p>Happy Birthday! 🎂</p>
+  <p>I wanted to make something a little different for your day—not a grand speech, not a dramatic movie scene, just a small surprise with a few memories, a game, and some genuine wishes.</p>
+  <p>Life keeps moving, people grow, and paths sometimes look different than they once did. Still, that doesn't take away the good moments that were once real. I can appreciate those moments and, at the same time, wish you nothing but good things ahead.</p>
+  <p>I hope this year brings you more confidence, peaceful nights, exciting opportunities, laughter with your favourite people, and the courage to choose what makes you happy. May you keep discovering new things about yourself and keep being wonderfully, unmistakably you.</p>
+  <p>And please remember: birthdays are legally allowed to include extra dessert, dramatic selfies, and absolutely unreasonable amounts of cake. I don't make the rules. 😌🍰</p>
+  <p class="note">No pressure to reply or say anything back. Just enjoy your day, smile a little, and let this be a simple birthday wish sent from far away.</p>
+  <p>Take care of yourself, Mahi. Stay happy, stay safe, and have a beautiful 16 December. ♡</p>
+  <p style="text-align:right;color:#ffd98a;font-size:20px">— Krishna</p>
+ </div>
+</section>
+
+<footer>
+ <div style="font-size:42px;color:#ff9fc9">♡</div>
+ <h2 style="font-size:clamp(30px,7vw,52px)">Happy Birthday, Mahi!</h2>
+ <p>May your next chapter be your favourite one yet.</p>
+ <div class="small">A LITTLE SURPRISE MADE WITH KINDNESS · 16.12</div>
+</footer>
+
+<script>
+function reveal(el,msg){el.innerHTML='<strong>UNLOCKED ✨</strong>'+msg;el.style.cursor='default'}
+const icons=['🌙','🌸','⭐','🦋','🌙','🌸','⭐','🦋'];let first=null,lock=false,matches=0;
+function startGame(){
+ const grid=document.getElementById('gamegrid');grid.innerHTML='';first=null;lock=false;matches=0;
+ document.getElementById('score').textContent='0';document.getElementById('gameResult').textContent='Ready? Tap any two cards.';document.getElementById('secretBtn').style.display='none';document.getElementById('secret').style.display='none';
+ const deck=[...icons].sort(()=>Math.random()-.5);
+ deck.forEach((v,i)=>{const b=document.createElement('button');b.className='tile';b.textContent='?';b.dataset.value=v;b.setAttribute('aria-label','Hidden card '+(i+1));b.onclick=()=>flipTile(b);grid.appendChild(b)});
+}
+function flipTile(b){
+ if(lock||b.classList.contains('done')||b===first)return;
+ b.textContent=b.dataset.value;b.classList.add('open');
+ if(!first){first=b;return}
+ if(first.dataset.value===b.dataset.value){
+  first.classList.remove('open');b.classList.remove('open');first.classList.add('done');b.classList.add('done');first=null;matches++;
+  document.getElementById('score').textContent=matches;
+  if(matches===4){document.getElementById('gameResult').textContent='You did it! Birthday champion unlocked. 🏆';document.getElementById('secretBtn').style.display='inline-block';}
+ }else{
+  lock=true;const prev=first;first=null;
+  setTimeout(()=>{prev.textContent='?';b.textContent='?';prev.classList.remove('open');b.classList.remove('open');lock=false},750);
+ }
+}
+function birthdayAnswer(){
+ const v=document.getElementById('answer').value.trim();
+ document.getElementById('answerResult').textContent=v?'Approved! ✨ Official birthday recipe: more '+v+', more laughter, and less stress.':'Aha, keeping your answer mysterious? That works too. 😄';
+}
+startGame();
+</script>
+</body></html>
